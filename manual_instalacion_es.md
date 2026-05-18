@@ -166,3 +166,11 @@ OllamaBot/
 - [Documentación de Ollama](https://ollama.ai/docs)
 - [Descargas de Python](https://www.python.org/downloads)
 - [Documentación de WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/)
+
+### Adaptación de Modelos a la Tarjeta Gráfica
+
+Es importante adaptar los modelos de Ollama a la tarjeta gráfica disponible en tu ordenador para garantizar un rendimiento óptimo.
+
+#### Cómo verificar tu tarjeta gráfica en Windows 11
+
+1. Presiona `Win + S` y escribe "Administrador de dispositivos".

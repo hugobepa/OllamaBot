@@ -166,3 +166,32 @@ OllamaBot/
 - [Ollama Documentation](https://ollama.ai/docs)
 - [Python Downloads](https://www.python.org/downloads)
 - [WinGet Documentation](https://learn.microsoft.com/en-us/windows/package-manager/winget/)
+
+### Adapting Models to Your GPU
+
+It is important to adapt Ollama models to the GPU available on your computer to ensure optimal performance.
+
+#### How to Check Your GPU on Windows 11
+
+1. Press `Win + S` and type "Device Manager".
+2. Click on "Device Manager".
+3. Expand the "Display adapters" section to see your GPU model.
+
+#### Configuring Models
+
+If you have an NVIDIA GPU with 6GB of VRAM, you can configure the model in `config.py` as follows:
+
+```python
+# config.py
+OLLAMA_MODEL = "nvidia-optimized-model"
+```
+
+#### Available Models in Ollama
+
+Check Ollama's documentation to see the available models and select the one that best suits your task and hardware. For example:
+
+- `base-model`: Suitable for general tasks.
+- `ocr-optimized-model`: Ideal for OCR.
+- `scraping-optimized-model`: Recommended for web scraping.
+
+Make sure to adjust the model in `config.py` according to your needs.

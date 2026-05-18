@@ -1,4 +1,5 @@
 <!-- markdownlint-disable -->
+
 # 📚 FASE 3: MANUAL DE USO COMPLETO + OPTIMIZACIÓN VRAM
 
 ## 📖 **MANUAL DE USO - OLLAMA BOT v1.0**
@@ -659,3 +660,31 @@ print("Manual completo: C:/OllamaBot/manual_uso.md")
 
 **Confirma para continuar o indica qué módulo adicional necesitas.**
 
+### Adaptación de Modelos a la Tarjeta Gráfica
+
+Es importante adaptar los modelos de Ollama a la tarjeta gráfica disponible en tu ordenador para garantizar un rendimiento óptimo.
+
+#### Cómo verificar tu tarjeta gráfica en Windows 11
+
+1. Presiona `Win + S` y escribe "Administrador de dispositivos".
+2. Haz clic en "Administrador de dispositivos".
+3. Expande la sección "Adaptadores de pantalla" para ver el modelo de tu tarjeta gráfica.
+
+#### Configuración de Modelos
+
+Si tienes una tarjeta gráfica NVIDIA con 6GB de VRAM, puedes configurar el modelo en `config.py` de la siguiente manera:
+
+```python
+# config.py
+OLLAMA_MODEL = "nvidia-optimized-model"
+```
+
+#### Modelos Disponibles en Ollama
+
+Consulta la documentación de Ollama para ver los modelos disponibles y selecciona el que mejor se adapte a tu tarea y hardware. Por ejemplo:
+
+- `base-model`: Adecuado para tareas generales.
+- `ocr-optimized-model`: Ideal para OCR.
+- `scraping-optimized-model`: Recomendado para scraping web.
+
+Asegúrate de ajustar el modelo en `config.py` según tus necesidades.
