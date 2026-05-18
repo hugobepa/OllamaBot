@@ -75,34 +75,34 @@ This project was developed with the help of artificial intelligence and uses Oll
 
 This project is licensed under the MIT License. See the LICENSE file for details.
 
-### Adaptación de Modelos a la Tarjeta Gráfica
+### Adaptation of Models to Your GPU
 
-Es importante adaptar los modelos de Ollama a la tarjeta gráfica disponible en tu ordenador para garantizar un rendimiento óptimo. Esto se puede hacer modificando la configuración en el archivo `config.py`.
+It is important to adapt Ollama models to the GPU available on your computer to ensure optimal performance. This can be done by modifying the configuration in the `config.py` file.
 
-#### Cómo verificar tu tarjeta gráfica en Windows 11
+#### How to Check Your GPU on Windows 11
 
-1. Presiona `Win + S` y escribe "Administrador de dispositivos".
-2. Haz clic en "Administrador de dispositivos".
-3. Expande la sección "Adaptadores de pantalla" para ver el modelo de tu tarjeta gráfica.
+1. Press `Win + S` and type "Device Manager".
+2. Click on "Device Manager".
+3. Expand the "Display adapters" section to see your GPU model.
 
-#### Ejemplo de Configuración
+#### Example Configuration
 
-Si tienes una tarjeta gráfica NVIDIA con 6GB de VRAM, puedes configurar el modelo en `config.py` de la siguiente manera:
+If you have an NVIDIA GPU with 6GB of VRAM, you can configure the model in `config.py` as follows:
 
 ```python
 # config.py
 OLLAMA_MODEL = "nvidia-optimized-model"
 ```
 
-#### Modelos Disponibles en Ollama
+#### Available Models in Ollama
 
-Consulta la documentación de Ollama para ver los modelos disponibles y selecciona el que mejor se adapte a tu tarea y hardware. Por ejemplo:
+Check Ollama's documentation to see the available models and select the one that best suits your task and hardware. For example:
 
-- `base-model`: Adecuado para tareas generales.
-- `ocr-optimized-model`: Ideal para OCR.
-- `scraping-optimized-model`: Recomendado para scraping web.
+- `base-model`: Suitable for general tasks.
+- `ocr-optimized-model`: Ideal for OCR.
+- `scraping-optimized-model`: Recommended for web scraping.
 
-Asegúrate de ajustar el modelo en `config.py` según tus necesidades.
+Make sure to adjust the model in `config.py` according to your needs.
 
 ---
 
@@ -141,3 +141,32 @@ Este proyecto fue desarrollado con la ayuda de inteligencia artificial y utiliza
 ### Licencia
 
 Este proyecto está licenciado bajo la Licencia MIT. Consulta el archivo LICENSE para más detalles.
+
+### Adaptación de Modelos a la Tarjeta Gráfica
+
+Es importante adaptar los modelos de Ollama a la tarjeta gráfica disponible en tu ordenador para garantizar un rendimiento óptimo. Esto se puede hacer modificando la configuración en el archivo `config.py`.
+
+#### Cómo verificar tu tarjeta gráfica en Windows 11
+
+1. Presiona `Win + S` y escribe "Administrador de dispositivos".
+2. Haz clic en "Administrador de dispositivos".
+3. Expande la sección "Adaptadores de pantalla" para ver el modelo de tu tarjeta gráfica.
+
+#### Ejemplo de Configuración
+
+Si tienes una tarjeta gráfica NVIDIA con 6GB de VRAM, puedes configurar el modelo en `config.py` de la siguiente manera:
+
+```python
+# config.py
+OLLAMA_MODEL = "nvidia-optimized-model"
+```
+
+#### Modelos Disponibles en Ollama
+
+Consulta la documentación de Ollama para ver los modelos disponibles y selecciona el que mejor se adapte a tu tarea y hardware. Por ejemplo:
+
+- `base-model`: Adecuado para tareas generales.
+- `ocr-optimized-model`: Ideal para OCR.
+- `scraping-optimized-model`: Recomendado para scraping web.
+
+Asegúrate de ajustar el modelo en `config.py` según tus necesidades.
