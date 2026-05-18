@@ -1,0 +1,114 @@
+# OllamaBot
+
+## English
+
+### Description
+
+OllamaBot is a unified system that integrates multiple functionalities, such as OCR, document processing, web scraping, and interactive chat. This project is designed to run locally using Ollama's AI models, optimized for hardware with 6GB of VRAM.
+
+### Technologies Used
+
+- Python
+- Ollama (local AI models)
+- Tesseract/PaddleOCR (for classic OCR)
+- JSON for result storage
+
+### Librerías Utilizadas
+
+El proyecto utiliza las siguientes librerías:
+
+#### Librerías estándar de Python
+
+- `pathlib`
+- `typing`
+
+#### Librerías externas
+
+- `ollama`
+- `pdfplumber`
+- `PyPDF2`
+- `docx`
+
+#### Módulos internos del proyecto
+
+- `config`
+- `output_handlers`
+
+### Main Features
+
+1. Interactive chat for general and technical queries.
+2. OCR to extract text from individual images or folders.
+3. Document processing for PDF, MD, and TXT formats.
+4. Drag-and-drop functionality for file processing.
+5. Web scraping to summarize URL content.
+6. JSON generation with extracted image information.
+
+### Example Usage
+
+1. Run the main script `main.py`.
+2. Select an option from the main menu.
+3. Follow the on-screen instructions to interact with the bot's features.
+
+### Ejecución en Windows 10/11
+
+Para ejecutar el proyecto en Windows 10/11, sigue estos pasos:
+
+1. Abre PowerShell:
+   - Presiona `Win + S` y escribe "PowerShell".
+   - Haz clic en "Windows PowerShell" o "PowerShell".
+
+2. Navega al directorio del proyecto usando el comando `cd`.
+
+3. Ejecuta el script principal con uno de los siguientes comandos:
+   - `py main.py`
+   - `python main.py`
+
+### Almacenamiento de Resultados
+
+Los resultados generados por el proyecto se guardan en la carpeta `resultados` dentro del directorio del proyecto.
+
+### Created By
+
+This project was developed with the help of artificial intelligence and uses Ollama's local models to ensure privacy and optimal performance on limited hardware.
+
+### License
+
+This project is licensed under the MIT License. See the LICENSE file for details.
+
+---
+
+## Español
+
+### Descripción
+
+OllamaBot es un sistema unificado que integra múltiples funcionalidades, como OCR, procesamiento de documentos, scraping web y chat interactivo. Este proyecto está diseñado para ser ejecutado localmente utilizando modelos de inteligencia artificial de Ollama, optimizados para hardware con 6GB de VRAM.
+
+### Tecnologías Utilizadas
+
+- Python
+- Ollama (modelos locales de IA)
+- Tesseract/PaddleOCR (para OCR clásico)
+- JSON para almacenamiento de resultados
+
+### Funcionalidades Principales
+
+1. Chat interactivo para consultas generales y técnicas.
+2. OCR para extraer texto de imágenes individuales o carpetas.
+3. Procesamiento de documentos en formatos PDF, MD y TXT.
+4. Funcionalidad de arrastrar y soltar para procesar archivos.
+5. Scraping web para resumir contenido de URLs.
+6. Generación de JSON con información extraída de imágenes.
+
+### Ejemplo de Uso
+
+1. Ejecuta el script principal `main.py`.
+2. Selecciona una opción del menú principal.
+3. Sigue las instrucciones en pantalla para interactuar con las funcionalidades del bot.
+
+### Creado Por
+
+Este proyecto fue desarrollado con la ayuda de inteligencia artificial y utiliza modelos locales de Ollama para garantizar privacidad y rendimiento óptimo en hardware limitado.
+
+### Licencia
+
+Este proyecto está licenciado bajo la Licencia MIT. Consulta el archivo LICENSE para más detalles.
